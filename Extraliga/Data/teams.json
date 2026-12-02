@@ -9,6 +9,7 @@
     "link_wiki"    : "https://cs.wikipedia.org/wiki/Banes_Motor_%C4%8Cesk%C3%A9_Bud%C4%9Bjovice",
     "link_youtube" : "",
     "link_facebook": "",
+    "city"         : "České Budějovice",
     "logo"         : ""
   },
   "CHM": {
@@ -21,6 +22,7 @@
     "link_wiki"    : "https://cs.wikipedia.org/wiki/Pir%C3%A1ti_Chomutov",
     "link_youtube" : "",
     "link_facebook": "",
+    "city"         : "Chomutov",
     "logo"         : ""
   },
   "MHK": {
@@ -33,6 +35,7 @@
     "link_wiki"    : "https://cs.wikipedia.org/wiki/Mountfield_HK",
     "link_youtube" : "",
     "link_facebook": "",
+    "city"         : "Hradec Králové",
     "logo"         : ""
   },
   "JIH": {
@@ -45,6 +48,7 @@
     "link_wiki"    : "https://cs.wikipedia.org/wiki/HC_Dukla_Jihlava",
     "link_youtube" : "",
     "link_facebook": "",
+    "city"         : "Jihlava",
     "logo"         : ""
   },
   "KVA": {
@@ -57,6 +61,7 @@
     "link_wiki"    : "https://cs.wikipedia.org/wiki/HC_Energie_Karlovy_Vary",
     "link_youtube" : "",
     "link_facebook": "",
+    "city"         : "Karlovy Vary",
     "logo"         : ""
   },
   "KLA": {
@@ -69,6 +74,7 @@
     "link_wiki"    : "https://cs.wikipedia.org/wiki/Ryt%C3%AD%C5%99i_Kladno",
     "link_youtube" : "https://www.youtube.com/@RytiriKladnoVideo",
     "link_facebook": "https://www.facebook.com/RytiriKladno",
+    "city"         : "Kladno",
     "logo"         : ""
   },
   "KOM": {
@@ -81,6 +87,7 @@
     "link_wiki"    : "https://cs.wikipedia.org/wiki/HC_Kometa_Brno",
     "link_youtube" : "",
     "link_facebook": "",
+    "city"         : "Brno",
     "logo"         : ""
   },
   "LIB": {
@@ -93,6 +100,7 @@
     "link_wiki"    : "https://cs.wikipedia.org/wiki/B%C3%ADl%C3%AD_Tyg%C5%99i_Liberec",
     "link_youtube" : "",
     "link_facebook": "",
+    "city"         : "Liberec",
     "logo"         : ""
   },
   "LIT": {
@@ -105,6 +113,7 @@
     "link_wiki"    : "https://cs.wikipedia.org/wiki/HC_Verva_Litv%C3%ADnov",
     "link_youtube" : "",
     "link_facebook": "",
+    "city"         : "Litvínov",
     "logo"         : ""
   },
   "MBL": {
@@ -117,6 +126,7 @@
     "link_blog"    : "https://www.hokej.cz/klub/bk-mlada-boleslav/89",
     "link_facebook": "",
     "link_wiki"    : "https://cs.wikipedia.org/wiki/BK_Mlad%C3%A1_Boleslav",
+    "city"         : "Mladá Boleslav",
     "logo"         : ""
   },
   "OLO": {
@@ -129,6 +139,7 @@
     "link_wiki"    : "https://cs.wikipedia.org/wiki/HC_Olomouc",
     "link_youtube" : "",
     "link_facebook": "",
+    "city"         : "Olomouc",
     "logo"         : ""
   },
   "PCE": {
@@ -141,6 +152,7 @@
     "link_wiki"    : "https://cs.wikipedia.org/wiki/HC_Dynamo_Pardubice",
     "link_youtube" : "",
     "link_facebook": "",
+    "city"         : "Pardubice",
     "logo"         : ""
   },
   "PLZ": {
@@ -153,6 +165,7 @@
     "link_wiki"    : "https://cs.wikipedia.org/wiki/HC_%C5%A0koda_Plze%C5%88",
     "link_youtube" : "",
     "link_facebook": "",
+    "city"         : "Plzeň",
     "logo"         : ""
   },
   "SLA": {
@@ -165,6 +178,7 @@
     "link_wiki"    : "https://cs.wikipedia.org/wiki/HC_Slavia_Praha",
     "link_youtube" : "",
     "link_facebook": "",
+    "city"         : "Praha",
     "logo"         : ""
   },
   "SPA": {
@@ -177,6 +191,7 @@
     "link_wiki"    : "https://cs.wikipedia.org/wiki/HC_Sparta_Praha",
     "link_youtube" : "",
     "link_facebook": "",
+    "city"         : "Praha",
     "logo"         : ""
   },
   "TRI": {
@@ -189,6 +204,7 @@
     "link_wiki"    : "https://cs.wikipedia.org/wiki/HC_Ocel%C3%A1%C5%99i_T%C5%99inec",
     "link_youtube" : "",
     "link_facebook": "",
+    "city"         : "Třinec",
     "logo"         : ""
   },
   "VHK": {
@@ -201,6 +217,7 @@
     "link_wiki"    : "https://cs.wikipedia.org/wiki/VHK_ROBE_Vset%C3%ADn",
     "link_youtube" : "",
     "link_facebook": "",
+    "city"         : "Vsetín",
     "logo"         : ""
   },
   "VIT": {
@@ -213,6 +230,7 @@
     "link_wiki"    : "https://cs.wikipedia.org/wiki/HC_V%C3%ADtkovice_Ridera",
     "link_youtube" : "",
     "link_facebook": "",
+    "city"         : "Vítkovice",
     "logo"         : ""
   },
   "ZLN": {
@@ -225,6 +243,7 @@
     "link_wiki"    : "https://cs.wikipedia.org/wiki/RI_Okna_Berani_Zl%C3%ADn",
     "link_youtube" : "",
     "link_facebook": "",
+    "city"         : "Zlín",
     "logo"         : ""
   }
 }
